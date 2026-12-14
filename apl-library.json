@@ -1,0 +1,20 @@
+{
+  "name": "linkhub",
+  "package": "linkhub",
+  "version": "1.0.0",
+  "title": "مكتبة linkhub للغة APL",
+  "description": "مكتبة linkhub للغة APL. كلمات عربية للغة APL تلف حزمة linkhub.",
+  "entry": "linkhub_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "linkhub"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "linkhub"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-linkhub"
+}
